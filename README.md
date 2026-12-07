@@ -1,5 +1,7 @@
 # McKinsey Consultation Agent
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/I2M22BZHF5)
+
 A self-contained consulting-review skill for AI agents: it turns a question about any
 product, company, or market into a strategy-consulting-grade deliverable whose numbers
 are **sourced and adversarially re-derived before they are shown** — a McKinsey-style
