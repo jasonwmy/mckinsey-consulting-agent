@@ -1,6 +1,6 @@
 # McKinsey Consultation Agent
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/I2M22BZHF5)
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jaybuild)
 
 A self-contained consulting-review skill for AI agents: it turns a question about any
 product, company, or market into a strategy-consulting-grade deliverable whose numbers
@@ -109,3 +109,7 @@ Node + `docx`/`sharp` only for the optional Word briefing builder.
 
 Full rules: [`SKILL.md`](SKILL.md) and [`references/methodology.md`](references/methodology.md),
 [`references/design-system.md`](references/design-system.md), [`references/qc-checklist.md`](references/qc-checklist.md).
+
+---
+
+[![Support JayBuild on Ko-fi](assets/kofi-banner.jpg)](https://ko-fi.com/jaybuild)
